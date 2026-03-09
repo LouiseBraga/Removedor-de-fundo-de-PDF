@@ -33,7 +33,7 @@ def processar_pdf():
 # estar preparada para receber o argumento 'event', mesmo que não o usemos.
 def mostrar_sobre(event=None):
     texto_sobre = (
-        "Limpador de PDF v1.0\n\n"
+        "PDF BG Cleaner v1.0\n\n"
         "Desenvolvido por: Louise Braga\n"
         "Estudante de Análise e Desenvolvimento de Sistemas\n\n"
         "Contato para networking:\n"
@@ -44,10 +44,10 @@ def mostrar_sobre(event=None):
 
 # Construindo a Interface Gráfica
 janela = tk.Tk()
-janela.title("Limpador de PDF")
+janela.title("PDF BG Cleaner")
 janela.geometry("350x160") 
 
-texto_instrucao = tk.Label(janela, text="Clique abaixo para escolher\no PDF que deseja limpar.", pady=15)
+texto_instrucao = tk.Label(janela, text="Clique abaixo para escolher\no PDF que deseja remover o fundo.", pady=15)
 texto_instrucao.pack()
 
 botao_selecionar = tk.Button(janela, text="Selecionar PDF", command=processar_pdf, padx=20, pady=10)
